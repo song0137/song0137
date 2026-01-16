@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Xiao Song 👋
 
-<!--
-**song0137/song0137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Programming and Analysis student 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me 👯 
+
+Status: full-time 
+Interested in programming, databases.
+
+---
+
+
+## Goals
+Complete academic and personal projects
+Prepare for software developer
+
+---
+
+Thanks for visiting my GitHub profile.😄
+
+
+
